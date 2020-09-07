@@ -1,3 +1,5 @@
+![gpspi](https://user-images.githubusercontent.com/5150042/92418090-5b8bd580-f12b-11ea-979b-6ba6d757fad9.jpg)
+
 # Design Goals
 
 Instead of constantly polling the GPS device, Gpslogger has been designed to poll the device every X seconds and then take a photo only after Y feet have been traveled. Default values for X & Y are 10 seconds and 100 feet, respectively.
