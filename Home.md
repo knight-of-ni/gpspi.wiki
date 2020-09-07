@@ -15,11 +15,27 @@
 ## Prerequisites
 These instructions assume a basic working knowledge of the Linux command-line. It is expected the operating system has already been installed on the Raspberry Pi and you logged into the Pi, either from the local console or a remote ssh session.
 
-## Step 1 - Install GPS Dependencies
+## Step 1 - Configure OS and Install GPS Dependencies
 After the hardware is assembled and the Raspberry Pi is operational, install the following packages:
 ```
 sudo apt-get install ntp gpsd gpsd-clients python-gps python-geopy python-tz python-dateutil python-rpi.gpio
 ```
+
+Follow this excellent [guide from Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-11-ds18b20-temperature-sensing/overview) to wire and enable the DS18B20 temperature sensor.
+
+Add these lines to `/boot/config.txt`:
+```
+# Disable the pi ACT LED
+dtparam=act_led_trigger=none
+dtparam=act_led_activelow=on
+
+# Disable pi Camera LED
+disable_camera_led=1
+
+[All]
+gpu_mem=128
+```
+This will increase the amount of memory dedicated to the gpu (for the camera) and will disable the LED's, to conserve a small amount of power. Initially, you may want to leave the LED's enabled for troubleshooting purposes.
 
 ## Step 2 - Configure GPSD
 Create a gps user and add it to the dialout group:
