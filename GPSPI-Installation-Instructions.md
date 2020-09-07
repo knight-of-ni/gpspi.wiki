@@ -1,6 +1,6 @@
 ## Bill of Materials
-* A Raspberry Pi Zero is preferred, due to its size, but any Pi will do.
-* A case for the Raspberry Pi. The [official Pi Zero case](https://www.amazon.com/Official-Raspberry-Pi-Zero-Case/dp/B06Y593MHV/ref=sr_1_6?dchild=1&keywords=raspberry+pi+zero+case&qid=1599506203&sr=8-6) works well because it houses the camera as well.
+* A Raspberry Pi Zero is preferred, due to its smaller size, but any Pi will do.
+* A case for the Raspberry Pi. The [official Pi Zero case](https://www.amazon.com/Official-Raspberry-Pi-Zero-Case/dp/B06Y593MHV/ref=sr_1_6?dchild=1&keywords=raspberry+pi+zero+case&qid=1599506203&sr=8-6) works well because it also houses the camera.
 * A Raspberry Pi camera. I chose one with a [wide angle lens](https://www.amazon.com/gp/product/B083PW4BLH/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) but in hindsight it did not seem worth the extra $$ for this application.
 * Any GPS compatible with the [GPSD project](https://gitlab.com/gpsd/gpsd). I used [this one](https://www.amazon.com/gp/product/B078Y52FGQ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1).
 * [USB micro adapter](https://www.amazon.com/gp/product/B015GZOHKW/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) if the GPS unit has a USB Type A connector
