@@ -94,7 +94,9 @@ Systemctl should report the deamon is running. Verify you are receiving data fro
 ```
 cgps -s
 ```
-Do not proceed until this step is successful.
+If no data is being received, then move to a different location, preferably outside.
+
+Do not proceed until this step is successful!
 
 ## Step 3 - Configure NTP
 Append the following text to the end of `/etc/ntp.conf`:
@@ -147,4 +149,16 @@ Create the target folder for the photos and csv files:
 ```
 sudo mkdir -p /usr/local/gpsdata
 sudo chown gps:dialout /usr/local/gpsdata
+```
+Verify GPSLogger can retrieve data from the GPS as the gps user:
+```
+su gps
+/usr/local/bin/gpslogger.py
+```
+
+Be patient, as the script is not intended to run quickly. It will take at least 10-20 seconds before the initial data-point appears on the console. Once successful,press CTRL-C to exit the program. Inspect `/usr/local/gpsdata`. There should be a new subfolder created, containing a csv file and one or more jpg photos. 
+
+Finally, configure the script to start as a service automatically at boot:
+```
+sudo systemctl enable --now gpslogger
 ```
