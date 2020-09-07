@@ -67,6 +67,7 @@ GPSD_OPTIONS="-n"
 
 Enable and start the GPSD daemon:
 ```
+sudo systemctl daemon-reload
 sudo systemctl enable --now gpsd
 sudo systemctl status gpsd
 ```
@@ -102,7 +103,8 @@ Enable and (re)start the NTP service:
 sudo systemctl daemon-reload
 sudo systemctl enable --now ntp
 ```
-Verify NTP is syncing the time with the GPS unit with `ntpq -p`. The output should be similar to the following:
+Verify NTP is syncing the time with the GPS unit with `ntpq -p`.
+The output should be similar to the following:
 ```
     remote           refid      st t when poll reach   delay   offset  jitter
 ==============================================================================
@@ -113,4 +115,17 @@ Verify NTP is syncing the time with the GPS unit with `ntpq -p`. The output shou
 *SHM(0)          .GPS.            0 l    7   16  377    0.000   -3.386   1.719
  SHM(1)          .PPS.            0 l    -   16    0    0.000    0.000   0.000
 ```
-## Step 4 - Check basic functionality
+## Step 4 - Install the GPS logger files
+Clone the GPSPI repo and copy the files into place:
+```
+cd
+git clone https://github.com/knight-of-ni/gpspi
+cd gpspi
+sudo cp gpslogger/gpslogger.py /usr/loca/bin/
+sudo cp gpslogger.service /etc/systemd/system/
+```
+Create the target folder for the photos and csv files:
+```
+sudo mkdir -p /usr/local/gpsdata
+sudo chown gps:dialout /usr/local/gpsdata
+```
