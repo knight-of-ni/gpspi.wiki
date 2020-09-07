@@ -1,5 +1,3 @@
-# GPSPI Assembly Instructions
-
 ## Bill of Materials
 * A Raspberry Pi Zero is preferred, due to its size, but any Pi will do.
 * A case for the Raspberry Pi. The [official Pi Zero case](https://www.amazon.com/Official-Raspberry-Pi-Zero-Case/dp/B06Y593MHV/ref=sr_1_6?dchild=1&keywords=raspberry+pi+zero+case&qid=1599506203&sr=8-6) works well because it houses the camera as well.
