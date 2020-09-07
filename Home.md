@@ -18,7 +18,8 @@ These instructions assume a basic working knowledge of the Linux command-line. I
 ## Step 1 - Configure OS and Install GPS Dependencies
 After the hardware is assembled and the Raspberry Pi is operational, install the following packages:
 ```
-sudo apt-get install ntp gpsd gpsd-clients python-gps python-geopy python-tz python-dateutil python-rpi.gpio
+sudo apt-get install ntp gpsd gpsd-clients python-gps python-geopy \
+     python-tz python-dateutil python-rpi.gpio
 ```
 
 Follow this excellent [guide from Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-11-ds18b20-temperature-sensing/overview) to wire and enable the DS18B20 temperature sensor.
