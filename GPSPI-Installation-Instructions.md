@@ -160,3 +160,5 @@ Finally, configure the script to start as a service automatically at boot:
 ```
 sudo systemctl enable --now gpslogger
 ```
+
+You may want to consider file sharing and auto-hotspot functionality for your device. See the other pages in this wiki for details.
