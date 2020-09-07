@@ -13,7 +13,7 @@
 * Something to hold all the pieces, such as a [shoulder strap mounted smartphone case](https://www.amazon.com/gp/product/B0821HFZBG/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1).
 
 ## Prerequisites
-These instructions assume a basic working knowledge of the Linux command-line. It is expected the operating system has already been installed on the Raspberry Pi and you logged into the Pi, either from the local console or a remote ssh session.
+These instructions assume a basic working knowledge of the Linux command-line. It is expected the operating system has already been installed on the Raspberry Pi and you logged into it, either from the local console or a remote ssh session.
 
 ## Step 1 - Configure OS and Install GPS Dependencies
 Follow this excellent [guide from Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-11-ds18b20-temperature-sensing/overview) to wire and enable the DS18B20 temperature sensor.
