@@ -154,7 +154,7 @@ su gps
 /usr/local/bin/gpslogger.py
 ```
 
-Be patient, as the script is not intended to run quickly. It will take at least 10-20 seconds before the initial data-point appears on the console. Once successful,press CTRL-C to exit the program. Inspect `/usr/local/gpsdata`. There should be a new subfolder created, containing a csv file and one or more jpg photos. 
+Be patient, as the script is not intended to run quickly. It will take at least 10-20 seconds before the initial data-point appears on the console. Once successful, press CTRL-C to exit the program. Inspect `/usr/local/gpsdata`. There should be a new subfolder created, containing a csv file and one or more jpg photos. 
 
 Finally, configure the script to start as a service automatically at boot:
 ```
