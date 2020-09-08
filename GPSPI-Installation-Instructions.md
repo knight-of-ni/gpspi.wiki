@@ -140,7 +140,7 @@ Clone the GPSPI repo and copy the files into place:
 cd
 git clone https://github.com/knight-of-ni/gpspi
 cd gpspi
-sudo cp gpslogger/gpslogger.py /usr/loca/bin/
+sudo cp gpslogger/gpslogger.py /usr/local/bin/
 sudo cp gpslogger.service /etc/systemd/system/
 ```
 Create the target folder for the photos and csv files:
